@@ -1,4 +1,4 @@
-# Tree based cascading input controls
+# A hierarchical, tree based (cascading) input control
 
 When the JasperReports Server displays cascading input controls, it shows drop down lists for single selects, and a multi-select widget for multiple selects. As cascading values are selected in the UI, the related input controls are refreshed and displayed for selection.
 
