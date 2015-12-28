@@ -1,6 +1,6 @@
-# Overview of Cascading Input Controls
+# Cascading Input Controls
 
-In the JasperReports Server, cascading input controls allow a hierachical selection of parameters for a report, like couhtry -> state -> city. These are usually backed by queries, where selections from parameters higher in the hierachy are passed to parameters lower in the hierarchy - hence the "cascading". An individual cascading parameter can be either a multi-select or single select.
+In the JasperReports Server, cascading input controls allow a hierarchical selection of parameters for a report, like country -> state -> city. These are usually backed by queries, where selections from parameters higher in the hierarchy are passed to parameters lower in the hierarchy - hence the "cascading". An individual cascading parameter can be either a multi-select or single select.
 
 The Visualize.js API allows a developer to interact with the input controls of a report without running a report to get lists of valid values. With a cascading set of controls, you pass in sets of values to get the results for the next level down. For example:
 
