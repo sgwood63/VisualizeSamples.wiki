@@ -1,6 +1,6 @@
 Welcome to the VisualizeSamples wiki!
 
-VisualizeCascadingTree
+[[VisualizeCascadingTree|VisualizeCascadingTree]]
 
 VisualizeFolderTree
 
