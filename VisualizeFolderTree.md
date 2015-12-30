@@ -35,12 +35,29 @@ depends on:
 * ui.fancytree.css - a Fancytree skin, select from [https://github.com/mar10/fancytree/tree/master/dist]
 
 if using bootstrap: bootstrap.min.js and bootstrap CSS.
-	
-For example:
+
+Resource Types
+
+The array of resource types that can be filtered are:
+
+"folder", "dataType", "jdbcDataSource", "awsDataSource", "jndiJdbcDataSource"
+
+"virtualDataSource", "customDataSource", "beanDataSource", "xmlaConnection"
+
+"listOfValues", "file", "reportOptions", "dashboard", "adhocDataView"
+
+"query", "olapUnit", "reportUnit", "domainTopic", "semanticLayerDataSource"
+
+"secureMondrianConnection", "mondrianXmlaDefinition", "mondrianConnection", "inputControl"
+
+The full reference is at http://community.jaspersoft.com/documentation/tibco-jasperreports-server-visualizejs-guide/v62/api-reference-resourcessearch
+
+
+## Example:
 
 The following shows:
 
-Creating a new FolderTree that shows only folders, reports and dashboards.
+Creating a new FolderTree that shows only folders, reports and dashboards underneath the "/public" folder.
 
 The activate "treeOption" runs the selected report or dashboard in a div named "container".
 
