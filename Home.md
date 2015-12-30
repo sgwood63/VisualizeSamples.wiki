@@ -4,5 +4,5 @@ Welcome to the VisualizeSamples wiki!
 
 [[VisualizeCascadingTree|VisualizeCascadingTree]]
 
-VisualizeFolderTree
+[[VisualizeFolderTree|VisualizeFolderTree]]
 
